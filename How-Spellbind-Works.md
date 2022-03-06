@@ -89,7 +89,9 @@ Every action contains a `"action_type"`, and some other entries.
 
 Briefly, when you finishes using the `"item"`, if you are looking at an `"entity"` and the distance between it and you is not greater than `"distance"`,
 
-and it has the `"nbt_to_check"` NBT tag, you will instantly apply all of actions on that entity, so that your spell is performed.
+and it has the `"nbt_to_check"` NBT tag, you will instantly apply all of actions on that entity, one by one.
+
+In this way, your spell is performed.
 _________
 At the end of this page, I would like you to guess what effects the two spells have.
 
