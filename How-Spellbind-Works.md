@@ -6,7 +6,9 @@ Then all JSONs in it will be loaded and read.
 ________________
 For illustration purposes, let's take the [`example_spell.json`](https://github.com/RisingInIris2017/Spellbind-Minecraft-Mod-1.16.5/blob/master/src/main/resources/data/spellbind/spellbind_spells/example_spell.json) for an example.
 
-Spellbind mod adds it to its own datapack, and this datapack is loaded by your Minecraft game by default, so that you can test how it works easily.
+Spellbind mod adds it to its own datapack, and this datapack is loaded by your Minecraft game by default,
+
+so that you can test how it works easily.
 
 For convenience, I put it here.
 ```json
