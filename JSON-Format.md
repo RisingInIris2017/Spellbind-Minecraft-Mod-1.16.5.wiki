@@ -33,7 +33,7 @@ while the other columns on the right are the other action parameters correspondi
 | Action Type | Parameters | Meaning | Examples |
 |---|---|---|---|
 | "potion" | `potion_id` | Number ID of a potion effect, "1" is for Speed effect.<br>For vanilla potion effect IDs, see [this table](https://minecraft.fandom.com/wiki/Effect#:~:text=effects%2C%20except%20Wither.-,Effect%20list,-In%20Java%20Edition) | "1" |
-|  | `duration` | How many seconds should the potion effect lasts. "100" for 100 seconds. Decimals are not allowed. | "100" |
+|  | `duration` | How many **ticks** should the potion effect lasts. "100" for 100 ticks or 5 seconds. Decimals are not allowed. | "100" |
 |  | `amplifier` | Level of this potion effect, count from zero.<br>For example, when `potion_id` is "1" and `amplifier` is "0", the spell will give Speed I. <br>While when `potion_id` is "1" and `amplifier` is "1", the spell will give Speed II. | "0" |
 | "exec_command" | `command` | A command, do not start with `/`. This command will be executed **by server**. <br>If you want the command to select the spell target as its target, use `#target`.<br>For example, `kill #target` will kill the spell target.<br>NOTE: You can use relative coordinates `~`,but remember it behaves the same as a Command Block do. | "give @e apple 64"<br>"tp #target ~ ~80 ~" |
 | "nbt" | `nbt_string` | raw NBT.  | "{Saddle: 1b}"<br>"{Health: 100.0}" |
