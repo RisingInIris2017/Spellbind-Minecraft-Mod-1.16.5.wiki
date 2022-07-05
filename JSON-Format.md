@@ -16,7 +16,7 @@ Each object contained in the `spells` array is a spell. It must contain and only
 | `item` | String | ID of the item you need to use to cast this spell. | "minecraft:apple" |
 | `distance` | String | The farthest distance between the target of this spell and the caster of the spell.<br>It must be a number and can contain decimals. | "10.0" |
 | `entity` | String | ID of a type of mob that can be affected by this spell. <br>If you want the spell targets to players, use `"#player#"`.<br>If this spell works on any mobs(and players), use `"#i_dont_care#"`. | "minecraft:pig"<br>"#player#"<br>"#i_dont_care#". |
-| `nbt_to_check` | String | Name of an NBT tag. Only when the target has this tag does it can be affect by this spell.<br>If you want the spell works regardless of the target's NBT tags, use `"#i_dont_care#"`. | "NoAI"<br>"#i_dont_care#" |
+| `nbt_to_check` | String | Name of an NBT tag. Only when the target has this tag, or the target has this tag under the "ForgeData" tag (from version 1.1.0 or above), does it can be affect by this spell.<br>If you want the spell works regardless of the target's NBT tags, use `"#i_dont_care#"`. | "NoAI"<br>"#i_dont_care#" |
 | `actions` | Array | It contains several JSON objects, Each object is referred to as an "action" in the following paragraphs. | - |
 ## Parameters of an Action
 All parameters of an action are strings.
